@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.poppins-font {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+
+
+/* navbar style */
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-left: 80px;
+}
+.nav-link{
+   display: flex;
+   list-style: none;
+   gap: 30px;
+   font-weight: 600;
+   font-size: 1rem;
+   line-height: auto;
+   text-decoration: none;
+   margin-top: 40px;
+   margin-right: 10px;
+   width: 463px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #3A3A3A;
+    width: 62px;
+    /* gap: 30px; */
+}
+.nav-title{
+    width: 243px;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: #3A3A3A;
+}
+/* banner section */
+.banner-section{
+    display: flex;
+    gap: 133px;
+}
+.banner{
+    max-width: 582px;
+    margin: 0 auto;
+}
+.banner-title{
+    color: #3A3A3A;
+    font-weight: 700;
+    font-size: 3.25rem;
+    line-height: 70px;  
+}
+.banner-description{
+  color: #3A3A3A;
+  font-size: 1rem;
+  font-weight: 600;
+
+}
+.banner-btn{
+    padding: 10px 6px;
+    border-radius: 41px;
+    width: 196px;
+    color: #FFFFFF;
+    background-color: #E02C6D;
+    margin-top: 16px;
+
+}
+.cemara{
+    background-image: url(../images/Circle\ design.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 440px;
+    margin-top: 45px;
+    margin-right: 50px;
+}
+/* sponsor-section */
+.our-sponsor{
+    max-width: 1100px;
+    height: 110px;
+    margin: 70px auto;
+   
+
+}
+.our-sponsor image{
+     width: 100%; 
+}
+.sponsor-companis{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    gap: 61px;
+    border: 1px solid #C0CCDA;
+     padding: 30px 40px;
+
+}
+/* products section */
+/* .products-section{
+    max-width: 1047px;
+    margin: 0 auto;
+
+
+}
+.section-title{
+    text-align: center;
+    color: #3A3A3A;
+    font-weight: 600;
+    font-size: 1.77rem;
+    line-height: 70px;
+
+}
+.products-info{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+
+} */
+
+/* mobile device */
+@media screen and (max-width:576px){
+    .navbar{
+    flex-direction: column;
+    }
+    .nav-item{
+        display: none;
+    }
+    .banner-section{
+        flex-direction: column-reverse;
+        text-align: center;
+        
+    }
+    .sponsor-companis{
+        grid-template-columns: repeat(4,1fr);
+        
+    }
+   
+}
+/* tablet device */
+
+@media screen and (min-width:576px) and (max-width:992px){
+     .banner-section{
+      flex-direction: row;
+    }
+}
