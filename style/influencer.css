@@ -4,7 +4,11 @@
   font-family: "Poppins", sans-serif;
   font-style: normal;
 }
-
+.hidden-nav{
+    display: flex;
+    justify-content: space-between;
+    display: none;
+}
 
 /* navbar style */
 .navbar{
@@ -85,7 +89,7 @@
    
 
 }
-.our-sponsor image{
+.our-sponsor img{
      width: 100%; 
 }
 .sponsor-companis{
@@ -97,7 +101,7 @@
 
 }
 /* products section */
-/* .products-section{
+.products-section{
     max-width: 1047px;
     margin: 0 auto;
 
@@ -114,15 +118,70 @@
 .products-info{
     display: grid;
     grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+   
 
-} */
+}
+.product{
+    width: 280px;
+    padding: 15px;
+    border: 1px solid #FFFFFF;
+    box-shadow: 0px 0px 40px 0px #000000;
+
+
+}
+.product img{
+    width: 100%;
+}
+.product h3{
+    font-weight: 500;
+    font-size: 1.78;
+    line-height: 40px;
+    color: #18191F;
+}
+/* features-section */
+.features-section{
+    display: flex;
+    max-width: 1110px;
+    margin: 100px auto;
+    gap: 96px;
+}
+
+.features-title{
+    font-weight: 700;
+    font-size: 2.3rem;
+    line-height: 60px;
+    color: #0A0826;   
+}
+.features-description{
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 28px;
+    color: #6C6C6C;
+}
+.last-btn{
+    width: 130px;
+    padding: 6px 15px;
+    background-color: #E02C6D;
+    color: #FFFFFF;
+}
+.footer-section{
+    background-color: #0A0826;
+    height: 200px;
+    padding: 10px;
+}
+.footer-info{
+    text-align: center;
+    color: #FFFFFF;
+    
+}
 
 /* mobile device */
 @media screen and (max-width:576px){
     .navbar{
     flex-direction: column;
     }
-    .nav-item{
+    .nav-link{
         display: none;
     }
     .banner-section{
@@ -134,7 +193,25 @@
         grid-template-columns: repeat(4,1fr);
         
     }
-   
+    .products-info{
+        grid-template-columns: repeat(1,1fr);
+        justify-items: center;
+    }
+    .features-section{
+    flex-direction: column-reverse; 
+}
+    .features-info{
+        text-align: center;
+    }
+    .features-images{
+       text-align: center;
+    }
+    .hidden-nav{
+    display: flex;
+    justify-content: space-between;
+    
+
+}
 }
 /* tablet device */
 
